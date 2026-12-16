@@ -1,0 +1,23 @@
+{
+  "domain": "Replace with your target domain (e.g. Distributed Systems / LLM / Robotics)",
+  "courses": [
+    {
+      "id": "mit_6824_distributed_systems",
+      "syllabus_file": "mit_6824_distributed_systems.md",
+      "url": "https://pdos.csail.mit.edu/6.824/schedule.html",
+      "notes": "Example Quadrant 1: From-scratch distributed systems labs & papers"
+    }
+  ],
+  "materials": [
+    {
+      "file": "mit-6824/lec01_intro.txt",
+      "url": "https://pdos.csail.mit.edu/6.824/notes/l01.txt"
+    }
+  ],
+  "code_repos": [
+    {
+      "repo": "example-teaching-repo",
+      "url": "https://github.com/example-org/example-repo.git"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# =====================================================================
+# Grad Study Workbench — Copyright & Large-Binary Safe .gitignore
+# Keeps your original notes, blueprints, syllabi, sources.json & tools,
+# while preventing accidental upload of copyrighted books / huge PDFs.
+# =====================================================================
+
+# 1. Seed books / third-party ebooks & cloned reference book repos
+seed-materials/*
+!seed-materials/README.md
+
+# 2. Downloaded university lecture PDFs / handouts & cloned course repos
+#    (Reproducible anytime via: python tools/archive_courses.py all)
+top-courses/materials/
+top-courses/code-repos/
+top-courses/.cache/
+
+# 3. Optional: if you prefer NOT to commit compiled PDFs of your own
+#    study-docs to Git (to keep repo size tiny), uncomment the next line:
+# top-courses/study-docs/**/*.pdf
+
+# 4. Python & tool temporary outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+qa_report.json
+test_diagram.png
+demo_*.png
+
+# 5. OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

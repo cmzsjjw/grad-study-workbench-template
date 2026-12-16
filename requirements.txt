@@ -1,0 +1,7 @@
+# Core dependencies for tools/diagram_kit.py, tools/qa_check.py, and tools/export_pdf.py
+# Note: tools/archive_courses.py uses Python stdlib only and requires zero external packages.
+matplotlib>=3.8
+numpy>=1.26
+markdown-it-py>=3.0
+beautifulsoup4>=4.12
+Pygments>=2.17
